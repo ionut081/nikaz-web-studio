@@ -1093,11 +1093,13 @@ footer { text-align: center; padding: 2rem; border-top: 1px solid var(--border-c
     .trust-areas {
     justify-content: center !important;
     gap: 1rem !important;
+    margin-bottom: 2rem !important;
     }
     .trust-item {
     max-width: 140px !important;
     flex: 1 1 140px !important;
     padding: 1rem !important;
+    margin-bottom: 1rem !important;
     }
     .portfolio-grid {
     grid-template-columns: 1fr !important;
