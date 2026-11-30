@@ -338,13 +338,10 @@ body {
 
 /* Hero Section */
 .hero {
-    min-height: 800px;
-    height: 100vh;
-    max-height: 950px;
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
-    padding: 88px 8% 4rem;
+    padding: 120px 8% 4rem;
     box-sizing: border-box;
     width: 100%;
     background:
@@ -878,7 +875,7 @@ footer { text-align: center; padding: 2rem; border-top: 1px solid var(--border-c
     .logo { font-size:.82rem; }.logo-mark{width:34px;height:34px}
     .menu-toggle { display:flex; width:42px;height:42px;border:1px solid var(--border-color);border-radius:50%;background:transparent;align-items:center;justify-content:center;flex-direction:column;gap:5px;}
     .menu-toggle span{width:15px;height:1px;background:white}.nav-links{display:none;position:absolute;top:72px;left:0;right:0;padding:1.2rem;background:rgba(10,10,12,.96);border:1px solid var(--border-color);border-radius:12px;flex-direction:column;gap:1rem}.nav.active .nav-links{display:flex}
-    .hero { height:auto;max-height:none;min-height:780px;grid-template-columns:1fr;padding:120px 1.5rem 20px;text-align:center; }
+    .hero { height:auto;max-height:none;min-height:auto;grid-template-columns:1fr;padding:120px 1.5rem 20px;text-align:center; }
     .hero-content{align-self:start}.eyebrow{font-size:.64rem}.hero h1{font-size:3.2rem;letter-spacing:-2.5px}.hero-copy{font-size:.95rem;margin-left:auto;margin-right:auto}.hero .cta-buttons{justify-content:center}
     .about-section { padding: 4rem 1.5rem; }
     .about-card { padding: 1.5rem; }
